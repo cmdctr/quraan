@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البحث في القرآن الكريم</title>
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="index.css">
+    <script defer src="meta.js"></script>
+    <script defer src="utils.js"></script>
+    <script defer src="index.js"></script>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-search header-icon"></i>الباحث في المصحف الشريف</h1>
+            <p class="tagline">بحث مخصص في آيات القرآن الكريم</p>
+        </header>
+        
+        <!--div class="bismillah">وإنه لقرآن كريم</div-->
+        
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="كلمة البحث..." autofocus>
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i> بحث
+                </button>
+            </div>
+            
+            <div class="results-stats" id="resultsStats" style="display: none;">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalResults">0</span>
+                    <span class="stat-label">النتائج</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="totalVerses">0</span>
+                    <span class="stat-label">الآيات</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="totalSurahs">0</span>
+                    <span class="stat-label">السور</span>
+                </div>
+            </div>
+            
+            <div class="loading-spinner" id="loadingSpinner">
+                <div class="spinner"></div>
+                <p>جاري البحث في آيات القرآن الكريم...</p>
+            </div>
+        </div>
+        
+        <div class="results-container" id="resultsContainer">
+            <div class="no-results" id="noResults">
+                <i class="fas fa-book-open fa-3x" style="margin-bottom: 20px; color: #e0e6ed;"></i>
+                <p>ستظهر نتائج البحث هنا</p>
+                <p style="margin-top: 15px; font-size: 0.9rem;">جرب البحث عن "الرحمن ء ١"، "المغفرة ت ٢ + التقوى"، "الصلاة ع ٢"، أو "توبة م ٤"</p>
+            </div>
+            
+            <!-- Results will be inserted here by JavaScript -->
+            <div id="resultsList"></div>
+        </div>
+        
+        <div class="pagination-container" id="paginationContainer">
+            <!-- Pagination buttons will be inserted here by JavaScript -->
+        </div>
+        
+        <footer>
+            <p>محرك البحث في القرآن الكريم | 2026</p>
+            <p>
+																																								<a href="QuraanSearch.v1.0.apk" download class="download-link">
+																																								    <i class="fas fa-download"></i> تطبيق ’أندرويد‘
+																																								</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
